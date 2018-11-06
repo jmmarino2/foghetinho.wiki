@@ -2,12 +2,12 @@ Este proyecto consiste en el diseño, construcción y programación de un sencil
 
 El modelo anterior, [foghete](https://github.com/jmmarino2/foghete), era un robot sigue líneas convencional. Convencional significa: con sus ruedas, sus motores (en las ruedas), su arduino, sus sensores, etc...
 
-Lo que cambia en foghetinho respecto a foghete, es que esta vez queremos que haga honor a su nombre<sup>1</sup> y el robot se mueva a reacción, impulsado por hélices como las utilizadas en los drones.
+Lo que cambia en **foghetinho** respecto a **foghete**, es que esta vez queremos que haga honor a su nombre<sup>1</sup> y el robot se mueva a reacción, impulsado por hélices como las utilizadas en los drones.
 
 
 
 
 
-<sup>1</sup>: "Foghete" es la transcripción de "foguete" pronunciado con "gheada". "Foguete" significa "cohete" y, por lo tanto, "foguetiño" significa "cohetito" o "pequeño cohete". Si lo escribimos con "gheada" y con el dígrafo "nh" sustituyendo a la "ñ" (que al internete no suele gustar mucho), tenemos "foghetinho".
+<sup>1</sup>: _Foghete_ es la transcripción de _foguete_ pronunciado con _gheada_. _Foguete_ significa _cohete_ y, por lo tanto, _foguetiño_ significa _cohetito_ o _pequeño cohete_. Si lo escribimos con _gheada_ y con el dígrafo _nh_ sustituyendo a la _ñ_ (que al internete no suele gustar mucho), tenemos **_foghetinho_**.
 
 
