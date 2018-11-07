@@ -21,7 +21,7 @@
 + [04.-Programación](https://github.com/jmmarino2/foghetinho/wiki/04.-Programaci%C3%B3n)
 + * [04.01.-Primeros pasos. It's alive!](https://github.com/jmmarino2/foghetinho/wiki/04.01.-Primeros-pasos.-It's-alive!)
 + * [04.02.-Prueba de los sensores IR](https://github.com/jmmarino2/foghetinho/wiki/04.02.-Prueba-de-los-sensores-IR)
-+ * [04.03.-Probando el control de sentido y velocidad](https://github.com/jmmarino2/foghetinho/wiki/04.03.-Probando-el-control-de-sentido-y-velocidad)
++ * [04.03.-Probando la dirección](https://github.com/jmmarino2/foghetinho/wiki/04.03.-Probando-la-direcci%C3%B3n)
 + * [04.04.-Primer intento de seguimiento](https://github.com/jmmarino2/foghetinho/wiki/04.04.-Primer-intento-de-seguimiento)
 + * [04.05.-Mejorando el comportamiento](https://github.com/jmmarino2/foghetinho/wiki/04.05.-Mejorando-el-comportamiento)
 + * [04.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghetinho/wiki/04.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
