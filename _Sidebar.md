@@ -7,7 +7,6 @@
 + * [01.03.-Motorización](https://github.com/jmmarino2/foghetinho/wiki/01.03.-Motorizaci%C3%B3n)
 + * [01.04.-Microcontrolador](https://github.com/jmmarino2/foghetinho/wiki/01.04.-Microcontrolador)
 + * [01.05.-Sensores](https://github.com/jmmarino2/foghetinho/wiki/01.05.-Sensores)
-+ * * [01.05.01.-Sensores IR](https://github.com/jmmarino2/foghetinho/wiki/01.05.01.-Sensores-IR)
 
 ***
 + [02.-Esquemas](https://github.com/jmmarino2/foghetinho/wiki/02.-Esquemas)
