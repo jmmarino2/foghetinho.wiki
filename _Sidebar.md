@@ -22,11 +22,7 @@
 + * [04.01.-Primeros pasos. It's alive!](https://github.com/jmmarino2/foghetinho/wiki/04.01.-Primeros-pasos.-It's-alive!)
 + * [04.02.-Prueba de los sensores IR](https://github.com/jmmarino2/foghetinho/wiki/04.02.-Prueba-de-los-sensores-IR)
 + * [04.03.-Probando la dirección](https://github.com/jmmarino2/foghetinho/wiki/04.03.-Probando-la-direcci%C3%B3n)
-+ * [04.04.-Primer intento de seguimiento](https://github.com/jmmarino2/foghetinho/wiki/04.04.-Primer-intento-de-seguimiento)
-+ * [04.05.-Mejorando el comportamiento](https://github.com/jmmarino2/foghetinho/wiki/04.05.-Mejorando-el-comportamiento)
-+ * [04.06.-Cuatro ojos ven más que dos?](https://github.com/jmmarino2/foghetinho/wiki/04.06.-Cuatro-ojos-ven-m%C3%A1s-que-dos%3F)
-+ * [04.07.-Venga, que estamos en racha: 5 sensores](https://github.com/jmmarino2/foghetinho/wiki/04.07.-Venga,-que-estamos-en-racha:-5-sensores)
-+ * [04.08.-¿Ha dicho alguien algo sobre control PID?](https://github.com/jmmarino2/foghetinho/wiki/04.08.-%C2%BFAlguien-ha-dicho-algo-sobre-control-PID%3F)
++ * [04.04.-Foghetinho operativo](https://github.com/jmmarino2/foghetinho/wiki/04.04.-Foghetinho-operativo)
 
 ***
 + [05.-Cuestiones prácticas](https://github.com/jmmarino2/foghetinho/wiki/05.-Cuestiones-pr%C3%A1cticas)
