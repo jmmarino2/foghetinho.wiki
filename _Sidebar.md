@@ -10,8 +10,6 @@
 
 ***
 + [02.-Esquemas](https://github.com/jmmarino2/foghetinho/wiki/02.-Esquemas)
-+ * [02.01.-foghetinho básico con dos sensores](https://github.com/jmmarino2/foghetinho/wiki/02.01.-foghetinho-b%C3%A1sico-con-dos-sensores)
-+ * [02.02.-foghetinho completo con cinco sensores](https://github.com/jmmarino2/foghetinho/wiki/02.02.-foghetinho-completo-con-cinco-sensores)
 
 ***
 + [03.-Montaje](https://github.com/jmmarino2/foghetinho/wiki/03.-Montaje)
